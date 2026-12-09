@@ -1,20 +1,20 @@
 {
-  "name": "unix_ar",
-  "package": "unix-ar",
-  "version": "1.0.0",
-  "title": "مكتبة unix_ar — مكتبة unix_ar للغة APL للغة APL",
-  "description": "مكتبة unix_ar للغة APL. كلمات عربية للغة APL تلف حزمة unix_ar.",
-  "entry": "unix_ar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unix-ar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unix_ar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unix_ar"
+ "name": "unix_ar",
+ "package": "unix-ar",
+ "version": "1.0.0",
+ "title": "مكتبة unix_ar للغة APL",
+ "description": "مكتبة unix_ar للغة APL. كلمات عربية للغة APL تلف حزمة unix_ar.",
+ "entry": "unix_ar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unix-ar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unix_ar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unix_ar"
 }
