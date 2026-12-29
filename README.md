@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة unix_ar للغة APL
 
 مكتبة unix_ar للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unix_ar`.
